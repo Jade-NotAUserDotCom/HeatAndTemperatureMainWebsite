@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.9.3/tsparticles.bundle.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-in-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                        'float': 'float 3s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-slate-900 text-gray-100 font-sans antialiased">
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-xl font-bold gradient-text">Heat and Temperature</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-white transition-colors">Home</a>
+                    <a href="pages/about.html" class="text-gray-300 hover:text-white transition-colors"> About Us </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-16">
+        <!-- Overview Section -->
+        <section class="min-h-screen flex flex-col md:flex-row items-center justify-center p-8 sm:p-20 gap-8 text-center md:text-left">
+            <div id="tsparticles" class="absolute inset-0 -z-10"></div>
+            <div class="max-w-2xl">
+                <h1 class="text-5xl md:text-6xl font-bold gradient-text py-4 animate-fade-in">Heat and Temperature</h1>
+                <p class="text-lg text-gray-300 mx-auto animate-slide-up">Feeling the heat, you are not alone. As temperature rises, heat does to. Join us in feeling the heat of difficulty, or rather the ease of it, in this lesson about heat and temperature</p>
+                <a href="#learn-more" class="mt-8 inline-block bg-indigo-800 text-white font-bold py-3 px-6 rounded-lg hover:bg-indigo-700 transition-colors animate-fade-in">Learn More</a>
+            </div>
+            <div class="w-full md:w-1/2 max-w-md animate-fade-in">
+                <img src="images/physics_image.jpg" class="max-w-full rounded-lg shadow-2xl hidden md:flex" alt="Physics Image">
+            </div>
+        </section>
+
+        <!-- Fun Fact Section -->
+        <section class="py-20 px-4 sm:px-8 bg-slate-800/60">
+            <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8 bg-slate-800 rounded-lg p-8 shadow-lg">
+                <div class="md:w-2/3">
+                    <h2 class="text-3xl font-bold mb-4 gradient-text">Did you know?</h2>
+                    <p class="text-gray-300 mb-4">Men and women aren't the same when it comes to sweating in high heat. Men's sweat glands are more active than women's, making men more sweatier.</p>
+                    <button class="bg-indigo-800 text-white font-bold py-2 px-4 rounded-lg hover:bg-indigo-700 transition-colors">Tell me more</button>
+                </div>
+                <div class="md:w-1/3">
+                    <img src="https://rockay.com/cdn/shop/articles/why-do-i-sweat-so-much-when-running-1-blog_background_1920x1080_7e8e0102-be2c-424f-892e-2719bfea8e17_1100x.jpg?v=1642008696" alt="Banana Image" class="rounded-lg shadow-md">
+                </div>
+            </div>
+        </section>
+
+        <!-- Learn More Section -->
+        <section id="learn-more" class="py-20 px-4 sm:px-8">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Explore The Topics</h2>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <!-- Temperature -->
+                    <div class="bg-slate-800 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="images/monkeys.jpg" alt="Temperature and Heat Image" class="max-w-3xl w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2">Interactive thermometer</h3>
+                            <p class="text-gray-400 mb-4">Celsius, Fahrenheit, and Kelvin. They all say the temperature, each with their different numbers. Why must it be like that and how to convert one to another?</p>
+                            <a href="https://kurigohan1992.github.io/interactive-thermometer/" class="text-indigo-500 hover:text-indigo-300 font-semibold flex items-center">Visit Site <span class="material-symbols-outlined ml-2">arrow_forward</span></a>
+                        </div>
+                    </div>
+                    <!-- Heat Transfer Card -->
+                    <div class="bg-slate-800 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="images/campsite.jpeg" alt="Camp Image" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2">Heat Transfer</h3>
+                            <p class="text-gray-400 mb-4">Walking at a cold night, you spotted a campsite. A lone stew is at the campfire and when you opened the fire, it warms you up. Why?</p>
+                            <a href="https://jade-notauserdotcom.github.io/InHeatTransfer/" class="text-indigo-500 hover:text-indigo-300 font-semibold flex items-center">Visit Site <span class="material-symbols-outlined ml-2">arrow_forward</span></a>
+                        </div>
+                    </div>
+                    <!-- Heat Transfer Card -->
+                    <div class="bg-slate-800 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <img src="images/campsite.jpeg" alt="Camp Image" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2">Quiz</h3>
+                            <p class="text-gray-400 mb-4">Ready to take up what you have learned to the test?</p>
+                            <a href="https://super-kriztan.github.io/Conversion-Quiz/" class="text-indigo-500 hover:text-indigo-300 font-semibold flex items-center">Visit Site <span class="material-symbols-outlined ml-2">arrow_forward</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Importance Section -->
+        <section class="py-20 px-4 sm:px-8 bg-slate-800/70">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Why Calculus-Based Physics Matters</h2>
+                <div class="space-y-8">
+                    <div class="bg-slate-800 p-6 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-bold mb-3">For Computer Science</h3>
+                        <p class="text-gray-300">Lorem ipsum dolor sit amet consectetur adipiscing elit. Elit quisque faucibus ex sapien vitae pellentesque sem. Sem placerat in id cursus mi pretium tellus. Tellus duis convallis tempus leo eu aenean sed. Sed diam urna tempor pulvinar vivamus fringilla lacus.</p>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-bold mb-3">For Entertainment and Multimedia Computing</h3>
+                        <p class="text-gray-300">Lorem ipsum dolor sit amet consectetur adipiscing elit. Elit quisque faucibus ex sapien vitae pellentesque sem. Sem placerat in id cursus mi pretium tellus. Tellus duis convallis tempus leo eu aenean sed. Sed diam urna tempor pulvinar vivamus fringilla lacus.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-800/50  border-t border-slate-700 mt-20">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-2 gap-8">
+            <div>
+                <h3 class="font-bold text-lg">Quick Links</h3>
+                <ul class="mt-4 space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-white">Overview</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white">Temperature & Heat</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white">Fluids</a></li>
+                    <li><a href="pages/about.html" class="text-gray-400 hover:text-white">About Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold text-lg">Resources</h3>
+                <ul class="mt-4 space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-white">Link 1</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white">Link 2</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white">Link 3</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="bg-slate-900 py-4 px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-gray-500">&copy; 2025 CALPH++. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+<script>
+  tsParticles.load("tsparticles", {
+    background: {
+      color: "#0f172a"
+    },
+    particles: {
+      number: { value: 50 },
+      size: { value: 2 },
+      move: { enable: true, speed: 1 },
+      links: { enable: true, color: "#ffffff", distance: 100 }
+    }
+  });
+</script>
+
+</html>
